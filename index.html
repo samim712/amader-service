@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমাদের লোকাল সার্ভিস হাব</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; background-color: #f0f2f5; margin: 0; padding: 10px; }
+        header { background: #008080; color: white; text-align: center; padding: 20px; border-radius: 10px; margin-bottom: 20px; }
+        .card-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; }
+        
+        /* OLX স্টাইল কার্ড */
+        .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); padding-bottom: 15px; }
+        .card img { width: 100%; height: 180px; object-fit: cover; }
+        .info { padding: 15px; }
+        .name { font-size: 20px; font-weight: bold; margin: 0; }
+        .job { color: #008080; font-weight: bold; margin: 5px 0; }
+        .desc { font-size: 14px; color: #555; height: 40px; overflow: hidden; }
+        
+        /* বাটন ও রেটিং */
+        .rating { color: #ff9800; font-size: 18px; margin: 10px 0; }
+        .btn-group { display: flex; gap: 10px; padding: 0 15px; }
+        .btn { flex: 1; padding: 10px; border: none; border-radius: 5px; cursor: pointer; text-align: center; text-decoration: none; font-weight: bold; }
+        .btn-call { background: #28a745; color: white; }
+        .btn-msg { background: #007bff; color: white; }
+        .btn-report { background: #dc3545; color: white; margin-top: 10px; width: 90%; margin-left: 5%; }
+        
+        /* বিস্তারিত পেজ */
+        #details-page { display: none; background: white; padding: 20px; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>লোকাল সার্ভিস ও ভাড়া বাজার</h1>
+    <p>বিশ্বস্ত মিস্ত্রি ও গাড়ি ভাড়া পান এখানে</p>
+</header>
+
+<div class="card-container" id="main-list">
+    <div class="card">
+        <img src="https://via.placeholder.com/300x180?text=Bolero+Car" alt="গাড়ি">
+        <div class="info">
+            <p class="name">বোলেরো গাড়ি (ভাড়া)</p>
+            <p class="job">গাড়ি ও মালপত্র পরিবহন</p>
+            <p class="desc">ভাড়ায় চালিত বোলেরো। গুরগাঁও থেকে পশ্চিমবঙ্গ বা লোকাল ট্রিপ।</p>
+            <div class="rating">⭐⭐⭐⭐⭐ (৫.০)</div>
+        </div>
+        <div class="btn-group">
+            <a href="tel:YOUR_NUMBER" class="btn btn-call">কল দিন</a>
+            <a href="https://wa.me/YOUR_NUMBER" class="btn btn-msg">মেসেজ</a>
+        </div>
+        <button class="btn btn-report" onclick="alert('রিপোর্ট পাঠানো হয়েছে। আমরা ব্যবস্থা নিচ্ছি।')">হয়রানি রিপোর্ট করুন</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x180?text=Mason+Work" alt="রাজমিস্ত্রি">
+        <div class="info">
+            <p class="name">শামীম ইসলাম</p>
+            <p class="job">রাজমিস্ত্রি (প্লাস্টার স্পেশালিস্ট)</p>
+            <p class="desc">৫ বছরের অভিজ্ঞতা। ঘর প্লাস্টার ও টাইটসের কাজ করা হয়।</p>
+            <div class="rating">⭐⭐⭐⭐ (৪.৮)</div>
+        </div>
+        <div class="btn-group">
+            <a href="tel:YOUR_NUMBER" class="btn btn-call">কল দিন</a>
+            <a href="https://wa.me/YOUR_NUMBER" class="btn btn-msg">মেসেজ</a>
+        </div>
+        <button class="btn btn-report" onclick="alert('রিপোর্ট জমা হয়েছে।')">রিপোর্ট করুন</button>
+    </div>
+</div>
+
+<script>
+    // ভবিষ্যতে এখানে আরও মিস্ত্রি যোগ করার সিস্টেম করা যাবে
+    console.log("ওয়েবসাইট তৈরি!");
+</script>
+
+</body>
+</html>
